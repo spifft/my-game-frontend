@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Your custom styles */
+body {
+    background-color: #1a1a1a;
+}
+::-webkit-scrollbar {
+    width: 12px;
+}
+::-webkit-scrollbar-track {
+    background: #2a2a2a;
+}
+::-webkit-scrollbar-thumb {
+    background-color: #f5b800;
+    border-radius: 6px;
+    border: 3px solid #2a2a2a;
+}
+.glass-card {
+    background: rgba(42, 42, 42, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.text-shadow-gold {
+    text-shadow: 0 0 8px rgba(245, 184, 0, 0.7);
+}
+/* src/styles/globals.css */
+
+/* ... (your other custom styles are above this) ... */
+
+.font-display {
+  -webkit-font-smoothing: none !important;
+  -moz-osx-font-smoothing: grayscale !important;
+  image-rendering: pixelated !important;
+}
